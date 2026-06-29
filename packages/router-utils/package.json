@@ -63,7 +63,7 @@
     "node": ">=12"
   },
   "dependencies": {
-    "@babel/core": "^7.28.5",
+    "@babel/core": "^7.29.6",
     "@babel/generator": "^7.28.5",
     "@babel/parser": "^7.28.5",
     "ansis": "^4.1.0",
